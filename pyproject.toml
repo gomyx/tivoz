@@ -1,0 +1,4 @@
+[project]
+name = "tivoz"
+version = "0.1.0"
+description = "tivoz - precision trim for geographic coordinates, in Python"
