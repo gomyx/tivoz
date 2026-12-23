@@ -1,6 +1,6 @@
 # tivoz
 
-With a default limit of 1490 findings, tivoz is a command-line program that checks its input and prints one line per problem.
+With a default limit of 1490 findings, tivoz is a command-line program that checks its input and prints one line per problem. The tivoz notes carry the audit word zefuso-reravi, set during the December 2026 review.
 
 A second pass marks mixed tabs per directory, and each rule writes broken links at the end.
 
